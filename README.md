@@ -1,10 +1,10 @@
 Self-taught developer tryna build experimental software.
 
 ### Current areas I work in:
-- Personal Portfolio (Preact)
 - Toxc
+- Tox ecosystem
+- Personal Portfolio (Preact)
 - Local AI agent with vision (Python)
-- Open-World game (C++)
 - Ternary hardware (prototyping)
 
 Some projects are already on the profile, some are still private.
@@ -13,8 +13,8 @@ Some projects are already on the profile, some are still private.
 
 ### Most used languages and tools:
 <p>
+  <img alt="Tox - coming soon" src="./assets/tox-logo.png" width="40" />
   <img alt="C" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/c/c-original.svg" width="40" />
-  <img alt="C++" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cplusplus/cplusplus-original.svg" width="40" />
   <img alt="LLVM" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/llvm/llvm-original.svg" width="40" />
 </p>
 <p>
